@@ -1,0 +1,57 @@
+# 编译产物
+*.exe
+*.dll
+*.so
+*.dylib
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+build/
+Debug/
+Release/
+x64/
+
+# IDE
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.idea/
+.vscode/
+*.suo
+*.user
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# 输出文件（PPM、PNG等）
+*.ppm
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tga
+output/
+outputs/
+
+# 大数据文件（不推送到Git）
+*.fbx
+*.obj
+*.blend
+textures/
+assets/raw/
+
+# 构建目录
+bin/
+obj/
+
