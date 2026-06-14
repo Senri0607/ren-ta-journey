@@ -2,7 +2,7 @@
 
 ## 数学基础
 - [3Blue1Brown 线性代数的本质](https://www.bilibili.com/video/BV1ys411472E)
-- GAMES101 课件（本地备份）
+- GAMES101 课件（https://www.bilibili.com/video/BV1X7411F744）
 
 ## 渲染理论
 - 《Real-Time Rendering》第4版
